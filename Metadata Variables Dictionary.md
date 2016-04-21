@@ -23,6 +23,7 @@ All Site metadata variables start with `si_` followed by name
   `si_flux_network` | Site participating in the FLUXNET network | **Logical (TRUE or FALSE)**
   `si_dendro_network` | Site participating in the DENDROGLOBAL network | **Logical (TRUE or FALSE)**
   `si_remarks` | Remarks and commentaries useful to grasp some site-specific peculiarities | *Text (Optional)*
+  `si_code` | Internal site code | *Automatic text*
 
 ### Stand Metadata Variables
 
@@ -30,7 +31,7 @@ All Stand metada variables start with `st_` followed by name
 
   Variable    |  Definition  | Expected value
   :----------:|:-------------:|:--------------:
-  `st_code` | Stand name | Text
+  `st_name` | Stand name | Text
   `st_growth_condition` | Growth condition with respect to stand origin and management | **Drop-down selection**
   `st_treatment` | Treatment applied at stand level | *Text (Optional)*
   `st_age` | Mean stand age at the moment of sap flow measurements | **Numeric, more than 0**
@@ -64,7 +65,7 @@ All Plant metadata variables start with `pl_` followed by name
 
   Variable    |  Definition  | Expected value
   :----------:|:-------------:|:--------------:
-  `pl_code` | Plant code assigned by data contributors | **Free (numeric and/or text)**
+  `pl_name` | Plant code assigned by data contributors | **Free (numeric and/or text)**
   `pl_species` | Species identity of the measured plant | **Text, scientific name without author**
   `pl_treatment` | Experimental treatment (if any) | *Text (Optional)*
   `pl_dbh` | Diameter at breast height | **Numeric, more than 0**
@@ -75,17 +76,19 @@ All Plant metadata variables start with `pl_` followed by name
   `pl_sapw_depth` | Sapwood depth, measured at breast height | **Numeric, more than 0**
   `pl_bark_thick` | Plant bark thickness | **Numeric, more than 0**
   `pl_leaf_area` | Leaf area | **Numeric, more than 0**
-  `pl_sens_method` | Sap flow measures method | **Drop-down selection**
+  `pl_sens_meth` | Sap flow measures method | **Drop-down selection**
   `pl_sens_man` | Sap flow measures sensor manufacturer | **Drop-down selection**
   `pl_sens_cor_grad` | Correction for natural temperature gradients method | **Drop-down selection**
   `pl_sens_cor_zero` | Zero flow determination method | **Drop-down selection**
+  `pl_sens_calib` | Species-specific calibration used | **Drop-down selection**
   `pl_sap_units` | Units of sap flow measured (by individual plant or per sapwood area) | **Drop-down selection**
   `pl_sens_length` | Length of the needles or electrodes forming the sensor | **Numeric, more than 0**
   `pl_sens_hgt` | Sensor installation height, measured from the ground | **Numeric, more than 0**
   `pl_sens_timestep` | Subdaily time step of sensor measures | **Numeric, more than 0**
   `pl_radial_int` | Procedure for radial integration of whole-plant sap flow | **Drop-down selection**
-  `pl_azimuth_int` | Procedure for azimuthal integration of whole-plant sap flow | **Drop-down selection**
+  `pl_azimut_int` | Procedure for azimuthal integration of whole-plant sap flow | **Drop-down selection**
   `pl_remarks` | Remarks and commentaries useful to grasp some plant-specific peculiarities | *Text (Optional)*
+  `pl_code` | Internal plant code | *Automatic text*
 
 ### Environmental Metadata Variables
 
@@ -108,5 +111,4 @@ All Environmental metadata variables start with `env_` followed by name
   `env_swc_deep_depth` | Average depth for deep soil water content measures | **Numeric, more than 0**
   `env_plant_watpot` | Availability of water potential values for the same measured plants during the sap flow measures period | **Drop-down selection**
   `env_leafarea_seasonal` | Availability of seasonal course leaf area data and level | **Drop-down selection**
-  `env_sapflow_raw` | Availability of raw sap flow data | **Logical (TRUE or FALSE)**
   `env_remarks` | Remarks and commentaries useful to grasp some environmental-specific peculiarities | *Text (Optional)*
