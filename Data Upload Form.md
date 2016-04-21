@@ -1,6 +1,7 @@
 ## Upload form
 
-Data upload form can be found in [http://sapfluxnet.creaf.cat/](http://sapfluxnet.creaf.cat/).
+Data upload form can be found in
+[http://sfnform.creaf.cat/app/uploadform/](http://sfnform.creaf.cat/app/uploadform/).
 
 ## Completion instructions
 
@@ -14,10 +15,7 @@ Data upload form can be found in [http://sapfluxnet.creaf.cat/](http://sapfluxne
    files, use the corresponding buttons to select them. If they are provided in
    the same file as metadata, please indicate it in the checkboxes.
 
-5. Complete the capcha and press `Send/Save` button.
+5. Complete the captcha and press `Send/Save` button.
 
 An email will be sent to the contributor direction indicating if the data has
 been succesfully uploaded.
-
-[[Previous | Data Contribution]] (Data contribution)  
-[[Next | Data Policy]] (Data policy)

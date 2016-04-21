@@ -10,7 +10,7 @@
 * **Data sharing and reuse** promote analyses of great scientific relevance and
   impact, and expands the value of individual datasets. The benefits of data reuse, in
   most occasions, greatly outweigh the risks and costs of data sharing, for an example see [here](http://ameriflux.lbl.gov/why-should-i-join-the-ameriflux-network/).
-  
+
 
 ### How can I contribute to SAPFLUXNET?
 
@@ -28,7 +28,3 @@
 
 *  Please contact us at <sapfluxnet@creaf.uab.cat> for any question related to
    the data collection procedure.
-
-
-[[Previous | Home]] (Home)  
-[[Next | Preliminary Data Survey]] (Preliminary Data Survey)

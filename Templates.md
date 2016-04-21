@@ -1,1 +1,4 @@
-Here there will be links to the templates
+### Metadata xlsx template
+
+Template excel file can be found
+[here](http://sfnform.creaf.cat/static/sfnform/media/sapfluxnet_metada_template_20160415.xlsx)
