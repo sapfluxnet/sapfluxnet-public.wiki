@@ -12,7 +12,7 @@
 
 ### Metadata survey results
 
-Sites and researchers willing to provide data are located in this
+Sites and researchers willing to provide data can be explored in this
 [shiny application](http://158.109.46.35:3838/preliminary_dashboard/):
 
 ![](resources/world_map.png)
