@@ -7,7 +7,7 @@ the basic information about the project, guidelines for data contribution and up
 
 *  SAPFLUXNET is an initiative aiming at compiling a **global database of sap
    flow measurements in plants** led by
-   [CREAF and an international team of researchers](http://sfnform.creaf.cat/app/team/).
+   [CREAF and an international team of researchers](http://sapfluxnet.creaf.cat/app/team/).
    The main goal of SAPFLUXNET is to advance in the scientific understanding of
    the **ecological factors driving plant transpiration across the globe**.
 
@@ -36,7 +36,7 @@ CGL2014-55883-JIN).
 
 ## Links
 
-- **[Public SAPFLUXNET webpage](http://sfnform.creaf.cat/app/)**
+- **[Public SAPFLUXNET webpage](http://sapfluxnet.creaf.cat/app/team/)**
 
 ## Wiki table of contents
 

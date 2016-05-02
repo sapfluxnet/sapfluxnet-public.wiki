@@ -7,7 +7,7 @@
   compile a global database of sap flow measured in plants coordinated by CREAF
   and initially funded by the Spanish Ministry of Economy and Competitiveness
   through grant Nº CGL2014-55883-JIN. Please visit
-  [http://sfnform.creaf.cat/app/](http://sfnform.creaf.cat/app/)
+  [http://sapfluxnet.creaf.cat/](http://sapfluxnet.creaf.cat/)
   for updated information on project acknowledgements and funding.
 
 * The SAPFLUXNET core team (SCT) is formed by researchers at CREAF

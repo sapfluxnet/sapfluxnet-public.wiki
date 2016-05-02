@@ -25,8 +25,9 @@
 ## Data submission
 
 * Our preferred channel to receive datasets is the
-  [data upload form](http://sapfluxnet.creaf.cat/). Please complete the form to
-  upload the data following the instructions in [[Data Upload Form]] section.
+  [data upload form](http://sapfluxnet.creaf.cat/app/uploadform/).
+  Please complete the form to upload the data following the instructions in
+  [[Data Upload Form]] section.
 
 * Alternatively, we also accept datasets sent by email attachments to
   <sapfluxnet@creaf.uab.cat>, following the same format and naming conventions.
@@ -36,10 +37,3 @@
 
   Example:
   > ESP_VAL_SOR data
-
-
-TO DO: Add guidelines and tutorials and other resources (videos...)
-
-- **[[Metadata Variables Dictionary | Metadata variables dictionary]]**
-
-- **[[Data Sheets | Data sheets]]**

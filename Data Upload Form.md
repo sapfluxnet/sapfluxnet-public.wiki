@@ -1,7 +1,7 @@
 ## Upload form
 
 Data upload form can be found in
-[http://sfnform.creaf.cat/app/uploadform/](http://sfnform.creaf.cat/app/uploadform/).
+[http://sapfluxnet.creaf.cat/app/uploadform/](http://sapfluxnet.creaf.cat/app/uploadform/).
 
 ## Completion instructions
 
