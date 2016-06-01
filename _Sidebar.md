@@ -10,4 +10,4 @@
   - **[[Data Upload Form]]**
   - **[[Templates]]**
   - **[[Examples]]**
-  - **[[FAQs Frequently asked questions and answers]]**
+  - **[[FAQs]]**
