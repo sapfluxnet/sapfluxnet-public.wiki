@@ -1,4 +1,5 @@
-In this section examples of metadata excel and data csv files can be found:
+In this section examples of metadata excel and data csv files corresponding
+to a real site (`ESP_VAL_SOR`) can be found:
 
 ## Metadata excel file example
 
