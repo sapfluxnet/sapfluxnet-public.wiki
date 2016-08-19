@@ -1,6 +1,8 @@
 ### Data requirements
 
-Here is a description of what sort of datasets we are looking for, highlighting the minimum requirements for acceptable data contributions. Please get in contact with us at sapfluxnet@creaf.uab.cat for any further questions:
+Here is a description of what sort of datasets we are looking for, highlighting the minimum requirements for acceptable data contributions. Please see for more details
+
+Please get in contact with us at sapfluxnet@creaf.uab.cat for any further questions:
 
 * **Sap flow or sap flux density time series**, measured in stems or whole plants (not in branches), at **sub-daily (e.g. hourly, half-hourly) resolution**, for a minimum continuous period of **3 months**, but ideally spanning **one year or growing season**.
 
