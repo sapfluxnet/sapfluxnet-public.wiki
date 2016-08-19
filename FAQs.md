@@ -1,6 +1,6 @@
 ### Frequently asked questions and answers
 
-> There **gaps** in the sap flow/environmental data time series. How should these be labelled?
+> There are **gaps** in the sap flow/environmental data time series. How should these be labelled?
 
 * It is ok to have gaps in the data, but we would prefer that, between the start and the end of a given time series, the **timestamp series are complete** (i.e. gaps in the data, but continuous timestamp, without 'jumps').
 * Our preferred way for labeling **missing data** is that they are just **left blank**, or use **NA**, the way they are  labeled in the R programming language.
