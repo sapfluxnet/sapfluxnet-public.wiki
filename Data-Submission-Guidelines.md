@@ -14,12 +14,12 @@
   explanation on how to prepare the [[Data Sheets]] and to see some [[Examples]].
 
 * Files must be named following the automatically generated names in the metadata
-  spreadsheet.
+  spreadsheet. **Please make sure that the names of the submitted files agree with the automatically generated name as seen in the corresponding data sheet within the spreadsheet workbook**.
 
 * We prefer that the data time series are submitted in separate .csv files,
   because our data extraction procedures work better this way. Alternatively,
   the metadata spreadsheet may also be sent with the sap flow and environmental
-  data directly pasted in the corresponding sheets (so only the spreadsheet is
+  data directly pasted in the corresponding sheets (then only the spreadsheet is
   submitted).
 
 ## Data submission
